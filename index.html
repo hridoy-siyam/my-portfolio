@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HMDS Portfolio</title>
+
+    <!-- CSS ファイル / CSS file -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- アイコン用フォント（サイト内の全アイコン）/ Icon font (all icons used on the site) -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- =====================================================================
+         ナビゲーションバー / NAVBAR
+         このページの一番上に固定される、ロゴとメニューボタンのバー。
+         This bar is fixed at the top of the page and contains the logo
+         and the menu (hamburger) button.
+    ===================================================================== -->
+    <header class="navbar">
+
+        <!-- ロゴ / Logo -->
+        <div class="logo">
+            <button class="logo-btn" id="logoBtn">HMDS</button>
+
+            <!-- ロゴをクリックすると、名前の意味が出てくるカード
+                 Clicking the logo shows a small card explaining what each letter means -->
+            <div class="logo-info" id="logoInfo">
+                <div class="line"><span class="letter">H</span><span class="arrow">→</span><span>Hridoy</span></div>
+                <div class="line"><span class="letter">M</span><span class="arrow">→</span><span>MD</span></div>
+                <div class="line"><span class="letter">S</span><span class="arrow">→</span><span>Siyam</span></div>
+                <div class="line"><span class="letter">U</span><span class="arrow">→</span><span>Uddin</span></div>
+            </div>
+        </div>
+
+        <!-- メニューボタン（サイドバーを開く）/ Menu button (opens the sidebar) -->
+        <button class="menu-btn" id="menuBtn"><i class="ri-menu-3-line"></i></button>
+
+    </header>
+    <!-- ================= ナビゲーションバー終了 / END NAVBAR ================= -->
+
+
+    <!-- サイドバーの後ろに敷く暗い背景 / Dark overlay behind the sidebar -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- =====================================================================
+         サイドバーメニュー / SIDEBAR MENU
+         全部のセクションが1つのページにまとまっているので、
+         リンクは全部「#セクションID」（アンカーリンク）になっている。
+         クリックするとそのセクションまで自動でスクロールする。
+
+         Every section now lives on this ONE page, so each link below is
+         an anchor link ("#section-id"). Clicking a link smoothly scrolls
+         down to that section instead of opening a new page.
+    ===================================================================== -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2>Menu</h2>
+            <button id="closeBtn"><i class="ri-close-large-line"></i></button>
+        </div>
+
+        <ul>
+            <li><a href="#home">🏠 Home</a></li>
+            <li><a href="#about">👤 About Me</a></li>
+            <li><a href="#vision">🎯 Vision</a></li>
+            <li><a href="#skills">🛠️ Skills</a></li>
+            <li><a href="#explore">🇯🇵 Explore Japan</a></li>
+            <li><a href="#kansha">🙏 Kansha (感謝)</a></li>
+            <li><a href="#contact">📞 Contact</a></li>
+        </ul>
+    </aside>
+    <!-- ================= サイドバー終了 / END SIDEBAR ================= -->
+
+
+    <!-- #####################################################################
+         1) ホームセクション / HOME SECTION
+         最初に表示される自己紹介の部分（名前・専攻・名言・写真）。
+         The first thing visitors see: name, major, a quote, and a photo.
+    ##################################################################### -->
+    <section id="home" class="home-section">
+        <div class="home-container">
+
+            <div class="home-content">
+                <h3>Hello, It's Me</h3>
+                <h1>Hridoy MD Siyam Uddin</h1>
+                <h2>And I'm a <span class="text-highlight">IT Student Of OBM (大阪バイオメディカル専門学校)</span></h2>
+                <p>
+「才能は生まれ持ったもの。<br>
+スキルは努力の積み重ねで身につく。」<br>
+
+— Will Smith</p>
+
+            </div>
+
+            <!-- プロフィール写真 / Profile photo -->
+            <div class="home-img">
+                <div class="img-box">
+                    <img src="images/web.JPG" alt="HMDS Profile">
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- ================= ホームセクション終了 / END HOME SECTION ================= -->
+
+
+    <!-- #####################################################################
+         2) 自己紹介セクション / ABOUT ME SECTION
+         左に写真つきのプロフィールカード、右に自己紹介のタイムライン。
+         Left side: a profile card with a photo. Right side: a timeline
+         with 5 short paragraphs about me (background, studies, dreams,
+         hobbies, values).
+    ##################################################################### -->
+    <section id="about" class="about-section">
+        <div class="about-container">
+
+            <!-- セクションのタイトル部分 / Section title block (reused on every section) -->
+            <div class="section-title">
+                <span class="sub-title">自己紹介 / My Story</span>
+                <h2>About Me</h2>
+                <div class="heading-line"></div>
+            </div>
+
+            <div class="about-grid">
+
+                <!-- 左：プロフィール写真カード / Left: profile photo card -->
+                <div class="profile-card">
+                    <div class="profile-big-img">
+                        <img src="images/profile.jpeg" alt="Hridoy MD Siyam Uddin">
+                    </div>
+                    <div class="profile-card-details">
+                        <p class="intro-p">2005年生まれ、バングラデシュ出身。現在は大阪でITプログラミングを学んでいます。</p>
+                    </div>
+                </div>
+
+                <!-- 右：タイムライン（5つの項目）/ Right: timeline (5 items) -->
+                <div class="about-timeline">
+
+                    <!-- ① 自己紹介 / Self-introduction -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="ri-user-smile-line"></i></div>
+                        <div class="timeline-content">
+                            <span class="time-period">🙋 自己紹介（Self-Introduction）</span>
+                            <p>皆さん、こんにちは。私の名前はリドイ エムディ シアム ウッディンです。2005年10月29日にバングラデシュのクミラ県で生まれ、現在20歳です。</p>
+                        </div>
+                    </div>
+
+                    <!-- ② 学歴 / Education background -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="ri-book-open-line"></i></div>
+                        <div class="timeline-content">
+                            <span class="time-period">📚 学歴（Education Background）</span>
+                            <p>2015年に小学校、2018年に中学校、そして2023年に高校を卒業しました。その後、日本で高等教育を受けることを目標に日本語の勉強を始めました。2024年3月にJLPT N5に合格し、同年7月に京都にある日本語学校へ入学して、日本での生活が始まりました。日本語学校では約1年9か月勉強し、今年3月に卒業しました。そして、今年4月から大阪バイオメディカル専門学校（OBM）のITプログラミング学科で勉強しています。</p>
+                        </div>
+                    </div>
+
+                    <!-- ③ 現在の学びと夢 / Current studies & dream -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="ri-code-s-slash-line"></i></div>
+                        <div class="timeline-content">
+                            <span class="time-period">💻 現在の学びと夢（Studies &amp; Dream）</span>
+                            <p>現在は、プログラミングやWeb開発、そしてさまざまなIT技術について学んでいます。将来は、優秀なシステムエンジニアとして日本の会社で働くことが私の夢です。その夢を実現するために、毎日新しいことを学びながら努力しています。</p>
+                        </div>
+                    </div>
+
+                    <!-- ④ 趣味・言語 / Hobbies & languages -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="ri-earth-line"></i></div>
+                        <div class="timeline-content">
+                            <span class="time-period">🌏 趣味・言語（Hobbies &amp; Languages）</span>
+                            <p>私は旅行が大好きです。今年は中国へ旅行したいと思っていますが、お金と時間の都合で行くのは難しいかもしれません。私は全部で6つの言語に触れてきました。ベンガル語、日本語、英語、ヒンディー語、ウルドゥー語で会話ができます。また、アラビア語は読むことができます。私の一番好きな食べ物はビリヤニで、作るのも得意です。日本料理では鮭茶漬けが一番好きです。</p>
+                        </div>
+                    </div>
+
+                    <!-- ⑤ 大切にしていること / What I value -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"><i class="ri-heart-line"></i></div>
+                        <div class="timeline-content">
+                            <span class="time-period">🕌 大切にしていること（What I Value）</span>
+                            <p>私は独身で、彼女はいません。私はイスラム教を大切にしており、家族のこともとても大切にしています。そして、新しいことを学ぶことが大好きです。これからも皆さんからたくさんのことを学びたいと思っています。どうぞよろしくお願いします。</p>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- タイムライン終了 / end about-timeline -->
+
+            </div>
+            <!-- about-grid 終了 / end about-grid -->
+
+        </div>
+    </section>
+    <!-- ================= 自己紹介セクション終了 / END ABOUT ME SECTION ================= -->
+
+
+    <!-- #####################################################################
+         3) ビジョンセクション / VISION SECTION
+         将来の目標の文章、その下に「習得したい技術」と
+         「取得を目指す資格・試験」を2列に並べて表示。
+         The main goal paragraph, followed by two side-by-side lists:
+         Programming Skills to learn, and Certifications/Exams to pass.
+    ##################################################################### -->
+    <section id="vision" class="vision-section">
+        <div class="vision-container">
+
+            <div class="section-title">
+                <span class="sub-title">将来の目標 / My Vision</span>
+                <h2>Vision</h2>
+                <div class="heading-line"></div>
+            </div>
+
+            <!-- 目標の文章 / Main goal text -->
+            <div class="vision-goal-card">
+                <p>
+                    私の目標は、日本で活躍できるITエンジニア・システムエンジニア（SE）になることです。
+                    そのために、プログラミングやソフトウェア開発、さまざまなIT技術を学び、実践的なスキルを
+                    身につけていきたいと考えています。2029年の卒業までに必要な知識・技術・資格を取得し、
+                    日本のIT企業でシステムエンジニアとして就職することが私の大きな目標です。
+                </p>
+            </div>
+
+            <!-- 習得したい技術 と 取得を目指す資格 を左右に並べる
+                 Programming Skills + Certification/Exam side by side -->
+            <div class="vision-columns">
+
+                <!-- 左：習得したい技術 / Left: skills to learn -->
+                <div class="vision-list-card">
+                    <h3><i class="ri-code-s-slash-line"></i> Programming Skills（習得したい技術）</h3>
+                    <ol class="vision-list">
+                        <li>Python</li>
+                        <li>Java / JavaScript</li>
+                        <li>HTML / CSS</li>
+                        <li>Linux</li>
+                        <li>SQL</li>
+                        <li>インターンシップ（3年次）</li>
+                        <li>Microsoft Office（Excel・Word・PowerPoint）</li>
+                    </ol>
+                </div>
+
+                <!-- 右：取得を目指す資格・試験 / Right: certifications & exams -->
+                <div class="vision-list-card">
+                    <h3><i class="ri-award-line"></i> Certification / Exam（取得を目指す資格・試験）</h3>
+                    <ol class="vision-list">
+                        <li>ITパスポート試験 合格</li>
+                        <li>基本情報技術者試験（FE）合格</li>
+                        <li>ビジネス日本語試験 合格</li>
+                        <li>日本語能力試験（JLPT）N2／N1 合格</li>
+                        <li>SPI試験対策・合格</li>
+                    </ol>
+                </div>
+
+            </div>
+            <!-- vision-columns 終了 / end vision-columns -->
+
+        </div>
+    </section>
+    <!-- ================= ビジョンセクション終了 / END VISION SECTION ================= -->
+
+
+    <!-- #####################################################################
+         4) スキルセクション / SKILLS SECTION
+         カードごとに1つの技術＋パーセンテージのプログレスバーを表示。
+         One card per skill, each showing an icon, name, and a
+         percentage progress bar.
+    ##################################################################### -->
+    <section id="skills" class="skills-section">
+        <div class="skills-container">
+
+            <div class="section-title">
+                <span class="sub-title">スキル / My Abilities</span>
+                <h2>Skills</h2>
+                <div class="heading-line"></div>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="ri-html5-fill" style="color:#e34c26;"></i></div>
+                    <h3>HTML</h3>
+                    <p>Web Structure</p>
+                    <div class="skill-meta">
+                        <div class="progress-line"><span class="html-progress"></span></div>
+                        <span class="percentage">80%</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="ri-css3-fill" style="color:#264de4;"></i></div>
+                    <h3>CSS</h3>
+                    <p>Web Styling &amp; Design</p>
+                    <div class="skill-meta">
+                        <div class="progress-line"><span class="css-progress"></span></div>
+                        <span class="percentage">75%</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="ri-terminal-box-line" style="color:#E95420;"></i></div>
+                    <h3>Linux (Ubuntu)</h3>
+                    <p>OS &amp; Terminal</p>
+                    <div class="skill-meta">
+                        <div class="progress-line"><span class="linux-progress"></span></div>
+                        <span class="percentage">50%</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="ri-code-box-line" style="color:#306998;"></i></div>
+                    <h3>Python</h3>
+                    <p>Programming Language</p>
+                    <div class="skill-meta">
+                        <div class="progress-line"><span class="python-progress"></span></div>
+                        <span class="percentage">45%</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="ri-windows-fill" style="color:#00a1f1;"></i></div>
+                    <h3>Microsoft Office</h3>
+                    <p>Word, Excel, PowerPoint</p>
+                    <div class="skill-meta">
+                        <div class="progress-line"><span class="office-progress"></span></div>
+                        <span class="percentage">60%</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="ri-cup-line" style="color:#f89820;"></i></div>
+                    <h3>Java</h3>
+                    <p>Core Programming</p>
+                    <div class="skill-meta">
+                        <div class="progress-line"><span class="java-progress"></span></div>
+                        <span class="percentage">15%</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="ri-database-2-line" style="color:#00758f;"></i></div>
+                    <h3>SQL</h3>
+                    <p>Database Management</p>
+                    <div class="skill-meta">
+                        <div class="progress-line"><span class="sql-progress"></span></div>
+                        <span class="percentage">5%</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- ================= スキルセクション終了 / END SKILLS SECTION ================= -->
+
+
+    <!-- #####################################################################
+         5) 日本探訪セクション / EXPLORE JAPAN SECTION
+         写真スライダー（合計10枚）。矢印ボタンかスワイプで写真を切り替える。
+         A photo slider with 10 frames total. Use the arrow buttons or
+         swipe to move between photos.
+    ##################################################################### -->
+    <section id="explore" class="explore-section">
+        <div class="explore-container">
+
+            <div class="section-title">
+                <span class="sub-title">私の日本の旅 / My Japan Journey</span>
+                <h2>Explore Japan</h2>
+                <div class="heading-line"></div>
+            </div>
+
+            <div class="gallery-frame">
+
+                <!-- 現在何枚目かを表示 / Shows which frame number we're on -->
+                <div class="frame-indicator-box">
+                    <span id="frame-text">FRAME 01</span>
+                </div>
+
+                <!-- スワイプ、または下の矢印ボタンで写真を切り替えられる
+                     Swipe or use the arrows below to move between photos -->
+                <div class="image-slider-wrapper" id="slider-wrapper">
+
+                    <!-- フレーム 1 -->
+                    <div class="slider-card">
+                        <img src="images/biwako.JPG" alt="Biwako Beach">
+                        <div class="card-caption">
+                            <h4>Biwako Beach</h4>
+                            <p>Otsu,Shiga</p>
+                        </div>
+                    </div>
+
+                    <!-- フレーム 2 -->
+                    <div class="slider-card">
+                        <img src="images/eigamura.JPG" alt="Kyoto">
+                        <div class="card-caption">
+                            <h4>太秦映画村</h4>
+                            <p>Kyoto</p>
+                        </div>
+                    </div>
+
+                    <!-- フレーム 3 -->
+                    <div class="slider-card">
+                        <img src="images/nissan.JPG" alt="Tokyo">
+                        <div class="card-caption">
+                            <h4>日産自動車大学校</h4>
+                            <p>Kyoto</p>
+                        </div>
+                    </div>
+
+                    <!-- フレーム 4 -->
+                    <div class="slider-card">
+                        <img src="images/IMG_5583.JPG" alt="Osaka">
+                        <div class="card-caption">
+                            <h4>宮ケ浜水泳場|沖島</h4>
+                            <p>Miyagahama Beach|Oki Island</p>
+                        </div>
+                    </div>
+
+                    <!-- フレーム 5 -->
+                    <div class="slider-card">
+                        <img src="images/uji.JPG" alt="Nara">
+                        <div class="card-caption">
+                            <h4>Uji|宇治市</h4>
+                            <p>Kyoto</p>
+                        </div>
+                    </div>
+
+                    <!-- フレーム 6 -->
+                    <div class="slider-card">
+                        <img src="images/arashiyama.JPEG" alt="Arashiyama">
+                        <div class="card-caption">
+                            <h4>Katsura River, Arashiyama</h4>
+                            <p>Kyoto</p>
+                        </div>
+                    </div>
+
+                    <!-- フレーム 7 -->
+                    <div class="slider-card">
+                        <img src="images/inari.jpg" alt="Fushimi Inari Taisha">
+                        <div class="card-caption">
+                            <h4>Senbon Torii Gates|千本鳥居</h4>
+                            <p>Fushimi Inari Taisha, Kyoto</p>
+                        </div>
+                    </div>
+
+                    <!-- フレーム 8 -->
+                    <div class="slider-card">
+                        <img src="images/sakura.JPG" alt="Cherry Blossoms">
+                        <div class="card-caption">
+                            <h4>Cherry Blossom Season</h4>
+                            <p>Sakura, Japan</p>
+                        </div>
+                    </div>
+
+                    <!-- フレーム 9 -->
+                    <div class="slider-card">
+                        <img src="images/stedio.JPG" alt="Universal Studios Japan">
+                        <div class="card-caption">
+                            <h4>Universal Studios Japan</h4>
+                            <p>Osaka</p>
+                        </div>
+                    </div>
+
+                    <!-- フレーム 10
+                         注意：nara.jpg はこちらの作業フォルダにまだ無い。
+                         自分の images フォルダに nara.jpg を入れておくこと！
+                         Note: nara.jpg is not in this working folder yet -
+                         make sure to put nara.jpg inside your own images folder. -->
+                    <div class="slider-card">
+                        <img src="images/nara.jpg" alt="Nara">
+                        <div class="card-caption">
+                            <h4>Nara Park</h4>
+                            <p>Nara|japan</p>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- スライダー終了 / end image-slider-wrapper -->
+
+                <!-- 矢印ボタン と ドット（現在位置）/ Arrow buttons and dots (current position) -->
+                <div class="gallery-nav-bar">
+                    <button class="nav-btn" id="prev-btn"><i class="ri-arrow-left-s-line"></i></button>
+                    <div class="nav-dots" id="dots-container"></div>
+                    <button class="nav-btn" id="next-btn"><i class="ri-arrow-right-s-line"></i></button>
+                </div>
+
+            </div>
+            <!-- gallery-frame 終了 / end gallery-frame -->
+
+        </div>
+    </section>
+    <!-- ================= 日本探訪セクション終了 / END EXPLORE JAPAN SECTION ================= -->
+
+
+    <!-- #####################################################################
+         6) 感謝セクション / KANSHA (THANK YOU) SECTION
+         お世話になった家族・先生・友人への感謝のメッセージ。
+         A short thank-you message for family, teachers, and friends.
+    ##################################################################### -->
+    <section id="kansha" class="kansha-section">
+        <div class="kansha-container">
+
+            <div class="section-title">
+                <span class="sub-title">感謝 </span>
+                <h2>Kansha - Thank You</h2>
+                <div class="heading-line"></div>
+            </div>
+
+            <div class="kansha-card">
+                <i class="ri-hand-heart-line kansha-icon"></i>
+
+                <p class="kansha-text-jp">
+                    ここまで支えてくださった家族、先生方、友人、そして日本での新しい出会いすべてに、
+                    心から感謝申し上げます。皆さんのおかげで、今の私があります。
+                </p>
+
+                <p class="kansha-text-bn">
+                  大阪バイオメディカル専門学校（OBM）で学ぶ機会をくださり、本当にありがとうございます。
+
+いつも温かくご指導・ご支援してくださるOBMの先生方に心より感謝いたします。
+
+そして、いつも一緒に学び、支え合ってくれるOBMのクラスメートの皆さん、本当にありがとうございます。
+                </p>
+            </div>
+
+        </div>
+    </section>
+    <!-- ================= 感謝セクション終了 / END KANSHA SECTION ================= -->
+
+
+    <!-- #####################################################################
+         7) 連絡先セクション / CONTACT SECTION
+         メールアドレスとGitHubをカード形式で表示。
+         Email and GitHub shown as gradient info-cards.
+    ##################################################################### -->
+    <section id="contact" class="contact-section">
+        <div class="contact-container">
+
+            <div class="section-title">
+                <span class="sub-title">連絡先 / Get In Touch</span>
+                <h2>Contact</h2>
+                <div class="heading-line"></div>
+            </div>
+
+            <div class="contact-card">
+                <p>お気軽にご連絡ください！下のIDから私に繋がることができます。</p>
+
+                <!-- ==========================================================
+                     連絡先IDリスト / CONTACT ID LIST
+                     新しいID（LinkedIn、Instagramなど）を追加したい時は、
+                     下の .contact-info-card の <a> ブロックを1つコピーして、
+                     絵文字（emoji）、ラベル（label）、リンク先（href）を
+                     変えるだけでOK。
+
+                     To add a new ID (LinkedIn, Instagram, etc.), just copy
+                     one of the .contact-info-card <a> blocks below and
+                     change the emoji, label, and href/value.
+                ========================================================== -->
+                <div class="contact-info-list">
+
+                    <!-- EMAIL / メール -->
+                    <a href="mailto:2026107009@obmps.com" class="contact-info-card">
+                        <div class="contact-info-icon">📧</div>
+                        <div class="contact-info-text">
+                            <span class="contact-info-label">Email</span>
+                            <span class="contact-info-value">2026107009@obmps.com</span>
+                        </div>
+                    </a>
+
+                    <!-- GITHUB -->
+                    <a href="https://github.com/hridoy-siyam" target="_blank" class="contact-info-card">
+                        <div class="contact-info-icon">💻</div>
+                        <div class="contact-info-text">
+                            <span class="contact-info-label">Github</span>
+                            <span class="contact-info-value">hridoy-siyam</span>
+                        </div>
+                    </a>
+
+                    <!-- 追加したい時の見本（コピーして使ってね）
+                         Example for adding more (copy and use this):
+                    <a href="https://linkedin.com/in/your-id" target="_blank" class="contact-info-card">
+                        <div class="contact-info-icon">🔗</div>
+                        <div class="contact-info-text">
+                            <span class="contact-info-label">LinkedIn</span>
+                            <span class="contact-info-value">your-id</span>
+                        </div>
+                    </a>
+                    -->
+
+                </div>
+                <!-- 連絡先IDリスト終了 / end contact-info-list -->
+            </div>
+
+        </div>
+    </section>
+    <!-- ================= 連絡先セクション終了 / END CONTACT SECTION ================= -->
+
+
+    <!-- JavaScript（メニューの開閉 + 探訪スライダー + スクロールに合わせたメニューのハイライト）
+         JavaScript (menu open/close + explore slider + highlight the menu while scrolling) -->
+    <script src="script.js"></script>
+
+</body>
+</html>
